@@ -1,0 +1,4 @@
+; AssertException: type matches but value does not.
+push int32(42)
+assert int32(99) ; <-- same type (int32) but 42 != 99
+exit

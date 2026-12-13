@@ -1,0 +1,4 @@
+; LexerException: instruction name not recognised.
+push int32(1)
+foobar          ; <-- unknown instruction
+exit

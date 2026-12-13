@@ -1,0 +1,4 @@
+; ParseException: print requires int8 on top; int16 is not int8.
+push int16(65)
+print           ; <-- top is int16, not int8
+exit

@@ -1,0 +1,4 @@
+; LexerException: instruction that takes no operand was given one.
+push int32(5)
+pop int32(5)    ; <-- pop takes no operand
+exit

@@ -1,0 +1,3 @@
+; LexerException: integer type given a floating-point literal.
+push int32(3.14) ; <-- int32 cannot hold a decimal value
+exit

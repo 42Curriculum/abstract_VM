@@ -1,0 +1,3 @@
+; LexerException: operand has no opening parenthesis.
+push int32 42   ; <-- missing '(' before value
+exit

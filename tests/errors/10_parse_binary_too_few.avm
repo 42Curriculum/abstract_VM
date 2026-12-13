@@ -1,0 +1,4 @@
+; ParseException: binary op needs >= 2 values; only 1 present.
+push int32(10)
+add             ; <-- stack has only one element
+exit

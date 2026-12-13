@@ -1,0 +1,6 @@
+; NoExitException: program never reaches an exit instruction.
+push int32(1)
+push int32(2)
+add
+dump
+; exit intentionally omitted

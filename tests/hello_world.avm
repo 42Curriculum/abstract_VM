@@ -1,0 +1,24 @@
+; Print "Hello!\n" using int8 ASCII values.
+
+push int8(10)   ; '\n'
+push int8(33)   ; '!'
+push int8(111)  ; 'o'
+push int8(108)  ; 'l'
+push int8(108)  ; 'l'
+push int8(101)  ; 'e'
+push int8(72)   ; 'H'
+print           ; H
+pop
+print           ; e
+pop
+print           ; l
+pop
+print           ; l
+pop
+print           ; o
+pop
+print           ; !
+pop
+print           ; \n
+pop
+exit

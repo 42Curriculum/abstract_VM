@@ -1,0 +1,4 @@
+; ParseException: assert type must match the stack top type.
+push int32(42)
+assert int16(42) ; <-- stack top is int32 but assert expects int16
+exit

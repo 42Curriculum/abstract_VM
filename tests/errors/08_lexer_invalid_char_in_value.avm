@@ -1,0 +1,3 @@
+; LexerException: non-numeric character inside value.
+push int32(4x2) ; <-- 'x' is not a digit
+exit

@@ -1,0 +1,41 @@
+; Basic program demonstrating all instructions.
+; Stack at exit contains nothing — every push is balanced.
+
+push int32(42)
+push int32(8)
+dump            ; prints: 8 / 42
+
+add             ; 42 + 8 = 50
+assert int32(50)
+
+push double(3.14)
+push double(1.0)
+sub             ; 3.14 - 1.0 = 2.14
+dump
+
+pop
+pop
+
+push int16(10)
+push int16(5)
+mul             ; 10 * 5 = 50
+dump
+
+push int16(2)
+div             ; 50 / 2 = 25
+dump
+
+push int16(3)
+mod             ; 25 % 3 = 1
+dump
+
+pop
+
+push int8(72)   ; 'H'
+push int8(105)  ; 'i'
+print           ; prints 'i'
+pop
+print           ; prints 'H'
+pop
+
+exit

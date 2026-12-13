@@ -1,0 +1,3 @@
+; ParseException: pop on an empty stack (caught at static analysis).
+pop             ; <-- nothing on the stack yet
+exit

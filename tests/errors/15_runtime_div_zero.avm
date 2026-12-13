@@ -1,0 +1,5 @@
+; DivisionByZeroException: divisor is zero at runtime.
+push int32(42)
+push int32(0)
+div             ; <-- division by zero
+exit

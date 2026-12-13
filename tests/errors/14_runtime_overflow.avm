@@ -1,0 +1,6 @@
+; OverflowException: arithmetic result exceeds the type's range.
+; int8 max is 127; 100 + 100 = 200 overflows at runtime.
+push int8(100)
+push int8(100)
+add             ; <-- 200 does not fit in int8 [-128, 127]
+exit

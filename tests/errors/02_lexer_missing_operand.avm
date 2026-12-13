@@ -1,0 +1,3 @@
+; LexerException: push/assert require an operand but none was given.
+push            ; <-- missing int8(N) / float(N) / ...
+exit
